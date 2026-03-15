@@ -1,0 +1,25 @@
+Version 4
+SymbolType BLOCK
+LINE Normal -32 65 -32 -32
+LINE Normal 80 16 -32 65
+LINE Normal -32 -32 80 16
+WINDOW 0 0 -40 Bottom 2
+WINDOW 3 0 72 Top 2
+SYMATTR Prefix X
+SYMATTR Value UA741
+SYMATTR ModelFile C:\Users\Anish Toshniwal\Downloads\ua741.txt
+PIN -32 0 LEFT 8
+PINATTR PinName +
+PINATTR SpiceOrder 1
+PIN -32 32 LEFT 8
+PINATTR PinName -
+PINATTR SpiceOrder 2
+PIN 16 -16 LEFT 8
+PINATTR PinName +V
+PINATTR SpiceOrder 3
+PIN 16 48 LEFT 8
+PINATTR PinName -V
+PINATTR SpiceOrder 4
+PIN 80 16 RIGHT 8
+PINATTR PinName OUT
+PINATTR SpiceOrder 5
