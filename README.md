@@ -1,10 +1,5 @@
 # 🎧 4-Stage Audio Amplifier
 
-![LTSpice](https://img.shields.io/badge/Tool-LTSpice-blue)
-![Analog](https://img.shields.io/badge/Domain-Analog%20Electronics-green)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-yellow)
-
 A **4-stage analog audio amplifier** built using **op-amps and discrete components**, designed to amplify low-level microphone signals and drive an **8Ω speaker**.
 
 ---
